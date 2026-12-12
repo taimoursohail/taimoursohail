@@ -1,107 +1,76 @@
 <div align="left">
 
-<!-- Top System Indicators -->
-<div align="left">
-  <img src="https://img.shields.io/badge/SYSTEM_STATUS-ONLINE_🔴-F3BD12?style=for-the-badge&logo=radio-tower&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/NETWORK-ENCRYPTED-F3BD12?style=for-the-badge&logo=git&logoColor=white" alt="Network" />
-  <img src="https://img.shields.io/badge/CLEARANCE-ROOT_USER-F3BD12?style=for-the-badge&logo=linux&logoColor=white" alt="Clearance" />
-</div>
+# Taimour Bin Sohail
 
-<br/>
+**Full-Stack Web Developer | Karachi, Pakistan**
 
-<div align="left">
-  <a href="https://github.com/taimoursohail">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=1000&pause=300&color=00AA44&multiline=true&repeat=false&width=850&height=230&lines=root@matrix-node:~%23+./init_profile.sh;------------------------------------------------------------------------;[IDENTITY]......+TAIMOUR+BIN+SOHAIL;[ROLE]..........+SOFTWARE+DEVELOPER;[PRIMARY+STACK].+PERN+STACK+(PostgreSQL%2C+Express.js%2C+React%2C+Node.js);[PLATFORMS].....+WORDPRESS+%26+WOOCOMMERCE+DEVELOPMENT;[CURRENT+STUDY].+PEARSON+BTEC+LEVEL+3+IT+EXTENDED+DIPLOMA;[NEXT+STEP].....+PEARSON+LEVEL+4+%26+LEVEL+5+HND+IN+COMPUTING;[GOAL]..........+ADVANCED+COMPUTER+SCIENCE+%26+GLOBAL+PROGRESSION;------------------------------------------------------------------------" alt="Terminal Initialization" />
+<p>
+  <a href="https://taimoursohail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-taimoursohail.com-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
-</div>
+  <a href="https://pk.linkedin.com/in/taimoursohail" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-taimoursohail-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/taimoursohail" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-taimoursohail-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 </div>
 
-<br/>
+---
 
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=1000&color=00AA44&left=true&vleft=true&width=850&height=30&lines=>_INITIALISING_CORE_STACK_MODULES..." alt="Loading Modules" />
-</div>
+### About Me
 
-<div align="left">
-  <img src="https://img.shields.io/badge/PostgreSQL-F3BD12?style=for-the-badge&logo=postgresql&logoColor=black" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Express.js-F3BD12?style=for-the-badge&logo=express&logoColor=black" alt="Express" />
-  <img src="https://img.shields.io/badge/React-F3BD12?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-F3BD12?style=for-the-badge&logo=nodedotjs&logoColor=black" alt="Node.js" />
-  <img src="https://img.shields.io/badge/WordPress-F3BD12?style=for-the-badge&logo=wordpress&logoColor=black" alt="WordPress" />
-  <img src="https://img.shields.io/badge/WooCommerce-F3BD12?style=for-the-badge&logo=woocommerce&logoColor=black" alt="WooCommerce" />
-</div>
+I am a Full-Stack Web Developer based in Karachi, Pakistan. I build reliable websites, online stores, and custom web applications that help businesses establish a strong online presence and serve their customers smoothly.
 
-<br/> <br/>
+Whether it is a custom software project or a complete e-commerce platform, my focus is on writing clean code, keeping things easy to use, and delivering practical results.
 
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=500&color=00AA44&width=850&height=45&lines=%3E_TECHNICAL_SKILLS_%26_SPECIALISATIONS" alt="Technical Skills Header" />
-</div>
+---
 
-| `SYSTEM_MODULE` | `CORE_TECHNOLOGIES` | `STATUS_FLAG` |
+### What I Do
+
+| Area | How I Help | Tools & Technologies |
 | :--- | :--- | :--- |
-| **[FULL_STACK_DEV]** | PERN Stack (PostgreSQL, Express.js, React, Node.js) | `ACTIVE_DEV` |
-| **[ECOMMERCE_CMS]** | Enterprise WordPress & WooCommerce Solutions | `PRODUCTION` |
-| **[DATABASE_SYS]** | PostgreSQL, Relational Data Modeling & Architecture | `OPTIMIZED` |
-| **[INFRASTRUCTURE]** | RESTful APIs, Git Versioning & Deployment Pipelines | `OPERATIONAL` |
-<br/>
-
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=500&color=00AA44&width=850&height=45&lines=%3E_ACADEMIC_ROADMAP_%26_OBJECTIVES" alt="Academic Roadmap Header" />
-</div>
-
-```text
-root@matrix-node:~# ./fetch_academic_records.sh
-
-[>] CURRENT_STATUS : ACTIVE
-[>] Qualification  : Pearson BTEC Level 3 IT Extended Diploma
-[>] Core Modules   : Software Engineering, Info Systems & Network Architecture
-
-[>] PATHWAY        : PENDING_TRANSITION
-[>] Target         : Pearson Level 4 & 5 HND in Computing
-[>] Specialisation : Advanced Systems Analysis & Computer Science Foundations
-
-[>] PRIMARY_DIRECTIVE
-[>] 01. Architecting scalable full-stack web applications (PERN).
-[>] 02. Engineering high-conversion enterprise e-commerce platforms.
-[>] 03. Advancing core computing credentials for global academic scaling.
-```
+| **Custom Web Applications** | Building complete websites and web apps from the ground up, handling both what users see and how data works behind the scenes. | React, Node.js, Express.js, PostgreSQL |
+| **Online Stores & Business Websites** | Creating easy-to-manage websites and e-commerce stores designed to turn visitors into customers. | WordPress, WooCommerce |
+| **Databases & Integrations** | Organizing business data securely and connecting websites with external services and booking or payment tools. | PostgreSQL, REST APIs, Git |
 
 <br/>
 
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3500&pause=500&color=00AA44&width=850&height=45&lines=%3E_PROFESSIONAL_EXPERIENCE_%26_PORTFOLIO" alt="Experience Header" />
-</div>
+<p align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Express.js-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/WordPress-1F2937?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress" />
+  <img src="https://img.shields.io/badge/WooCommerce-1F2937?style=flat-square&logo=woocommerce&logoColor=96588A" alt="WooCommerce" />
+</p>
 
-```text
-root@matrix-node:~# ./fetch_experience_records.sh --source="taimoursohail.com"
+---
 
-[+] CURRENT_DESIGNATION : Full-Stack Website Developer
-[-] Base of Operations  : Bahria Town Karachi, PK
-[-] Core Expertise      : Architecting Enterprise E-Commerce & Custom Web Solutions
+### Selected Projects
 
-[>] DEPLOYED_PROJECTS_DATABASE :
-    ├── [2025] Material Supplier     -> High-Conversion E-Commerce Platform
-    ├── [2024] Kebab Karachi, Dubai  -> Premium Restaurant & Ordering Platform
-    ├── [2024] Eco Shop Smethwick    -> Digital Retail Web Solution
-    ├── [2024] ServeX Services       -> Enterprise Service & Booking Portal
-    └── [2024] HVAC Presence         -> Corporate Business Infrastructure
+A look at some of the websites and platforms I have built for clients. Full portfolio available at [taimoursohail.com](https://taimoursohail.com).
 
-```
+| Year | Project | Description |
+| :--- | :--- | :--- |
+| **2025** | **Material Supplier** | E-commerce store built to manage product catalogs and drive online sales. |
+| **2024** | **Kebab Karachi, Dubai** | Restaurant website with a smooth online ordering experience. |
+| **2024** | **Eco Shop Smethwick** | Online retail store tailored for everyday digital shopping. |
+| **2024** | **ServeX Services** | Business website and online booking portal for service management. |
+| **2024** | **HVAC Presence** | Professional corporate website built for an HVAC business. |
 
-<div align="left">
+---
 
-<br/><br/>
+### Education & Goals
 
-<!-- Interactive Encrypted Links -->
-<a href="https://taimoursohail.com" target="_blank">
-  <img src="https://img.shields.io/badge/WEBSITE-TAIMOURSOHAIL.COM-F3BD12?style=for-the-badge&logo=googlechrome&logoColor=00AA44" alt="Website" />
-</a>
-<a href="https://pk.linkedin.com/in/taimoursohail" target="_blank">
-  <img src="https://img.shields.io/badge/LINKEDIN-taimoursohail-F3BD12?style=for-the-badge&logo=linkedin&logoColor=00AA44" alt="LinkedIn" />
-</a>
-<a href="https://github.com/taimoursohail" target="_blank">
-  <img src="https://img.shields.io/badge/GITHUB-taimoursohail-F3BD12?style=for-the-badge&logo=github&logoColor=00AA44" alt="GitHub" />
-</a>
+* **Currently Studying:** Pearson BTEC Level 3 Extended Diploma in IT (focusing on Software Engineering, Information Systems, and Network Architecture).
+* **Next Step:** Pearson Level 4 & Level 5 HND in Computing (specializing in Systems Analysis and Computer Science Foundations).
+* **Long-Term Goal:** Advancing my formal education in Computer Science and building scalable web solutions for businesses worldwide.
 
-</div>
+---
+
+<p align="left">
+  Open to web development projects, collaborations, and learning opportunities. Feel free to connect on <a href="https://pk.linkedin.com/in/taimoursohail">LinkedIn</a> or visit <a href="https://taimoursohail.com">taimoursohail.com</a>.
+</p>
